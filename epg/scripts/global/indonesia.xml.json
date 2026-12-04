@@ -135,9 +135,9 @@
 		"channel_id": "CNNIndonesia.id"
 	},
 	{
-		"origin": "CINEMACHI MAX - [Channel 10].id",
-		"channel_name": "ID: Cinemachi Max",
-		"channel_id": "CinemachiMax.uk.id"
+		"origin": "Cartoonito.id",
+		"channel_name": "Cartoonito",
+		"channel_id": "Cartoonito.id"
 	},
 	{
 		"origin": "CINEMACHI MAX HD - [Channel 404].id",
@@ -245,14 +245,14 @@
 		"channel_id": "HITSMovies.id"
 	},
 	{
-		"origin": "HITS MOVIES HD - [Channel 409].id",
-		"channel_name": "ID: HITS Movies",
-		"channel_id": "HITSMovies.sg.id"
+		"origin": "HipHipHoree!.id",
+		"channel_name": "Hip Hip Horee",
+		"channel_id": "HipHipHoree!.id"
 	},
 	{
-		"origin": "IDX - [Channel 100].id",
-		"channel_name": "ID: IDX Channel",
-		"channel_id": "IDXChannel.id"
+		"origin": "Horee.id",
+		"channel_name": "Horee",
+		"channel_id": "Horee.id"
 	},
 	{
 		"origin": "IDXChannel.id",
@@ -331,7 +331,7 @@
 	},
 	{
 		"origin": "SindonewsTV.id",
-		"channel_name": "ID: SindoNews TV",
+		"channel_name": "Sindo News TV",
 		"channel_id": "SindonewsTV.id"
 	},
 	{
@@ -450,9 +450,9 @@
 		"channel_id": "MDTV.id"
 	},
 	{
-		"origin": "NHK World - [Channel 355].id",
+		"origin": "NHKWorldJapan.id",
 		"channel_name": "NHK World Japan",
-		"channel_id": "NHKWorldJapan.jp.id"
+		"channel_id": "NHKWorldJapan.id"
 	},
 	{
 		"origin": "NHKWorldPremium.id",
@@ -465,7 +465,7 @@
 		"channel_id": "NickJrAsia.sg.id"
 	},
 	{
-		"origin": "Nick.id",
+		"origin": "Nickelodeon.id",
 		"channel_name": "Nickelodeon",
 		"channel_id": "Nickelodeon.id"
 	},
