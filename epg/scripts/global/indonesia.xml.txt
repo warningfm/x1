@@ -1,6 +1,5 @@
 ABCAustralia.id;ABC Australia.id
 AFN.id;Asian Food Network.id
-Africanews.id;Africanews.id
 AjwaTV.id;Ajwa TV.id
 AlJazeeraArabic.id;Al Jazeera Arabic.id
 AlJazeeraEnglish.id;Al Jazeera English.id
@@ -11,6 +10,7 @@ AntaraTV.id;Antara TV.id
 ANTV.id;ANTV.id
 Arirang.id;Arirang.id
 AXN.id;AXN.id
+BaliTV.id;Bali TV.id
 BBCEarth.id;BBC Earth.id
 BBCWorldNews.id;BBC World News.id
 beINSports1.id;beIN Sports 1.id
@@ -21,10 +21,10 @@ beINSports5.id;beIN Sports 5.id
 BeritaSatu.id;Berita Satu.id
 BioskopIndonesia.id;Bioskop Indonesia.id
 Bloomberg.id;Bloomberg.id
+BloombergTV.id;Bloomberg TV.id
 BTV.id;BTV.id
-BuddyStar.id;Buddy Star.id
-CartoonTV.id;Cartoon TV.id
-CartoonTVPremium.id;Cartoon TV Premium.id
+BUDDYSTARS.id;Buddy Star.id
+Cartoonito.id;Cartoonito.id
 CBeebies.id;CBeebies.id
 CCM.id;CCM.id
 CCTV4.id;CCTV 4.id
@@ -41,16 +41,16 @@ ChampionsTV3.id;Champions TV 3.id
 ChampionsTV5.id;Champions TV 5.id
 ChampionsTV6.id;Champions TV 6.id
 ChannelJowo.id;Channel Jowo.id
+ChannelNewsAsia.id;CNA.id
 ChineseDrama.id;Chinese Drama.id
 Cineedge.id;Cineedge.id
 CinemaWorld.id;CinemaWorld.id
 Cinemax.id;Cinemax.id
 CitraDrama.id;Citra Drama.id
-CNA.id;CNA.id
+CitraPlus.id;Citra Plus.id
 CNBCAsia.id;CNBC Asia.id
-CNBCIndonesia.id;CNBC Indonesia.id
 CNNIndonesia.id;CNN Indonesia.id
-CookingTV.id;Cooking TV.id
+CremaTV.id;Crema TV.id
 CrimeInvestigation.id;Crime Investigation.id
 DAAITV.id;DAAI TV.id
 DanceTV.id;Dance TV.id
@@ -64,26 +64,26 @@ DIMTV.id;DIM TV.id
 DiscoveryAsia.id;Discovery Asia.id
 DiscoveryChannel.id;Discovery Channel.id
 DMITV.id;DMI TV.id
+DramaWorld.id;Drama World.id
 Dreamworks.id;Dreamworks.id
 DuniaAnak.id;Dunia Anak.id
 DuniaLain.id;Dunia Lain.id
 DWEnglish.id;DW English.id
+DWTV.id;DW TV.id
 EatNGo.id;Eat N Go.id
+ElshintaTV.id;Elshinta TV.id
 Entertainment.id;Entertainment.id
 Euronews.id;Euronews.id
 FashionTV.id;Fashion TV.id
 FightSports.id;Fight Sports.id
-FightTV.id;Fight TV.id
-FoodTravel.id;Food Travel.id
-FootballTV.id;Football TV.id
 FOXNews.id;FOX News.id
 France24.id;France 24.id
+FREEDOM.id;FREEDOM.id
 Galaxy.id;Galaxy.id
-GalaxyPremium.id;Galaxy Premium.id
-GamingTV.id;Gaming TV.id
 GarudaTV.id;Garuda TV.id
 GlobalTrekker.id;Global Trekker.id
 GTV.id;GTV.id
+GTVWorld.id;GTV World.id
 HanacarakaTV.id;Hanacaraka TV.id
 HBO.id;HBO.id
 HBOFamily.id;HBO Family.id
@@ -96,30 +96,91 @@ Hits.id;HITS.id
 HitsMovies.id;HITS Movies.id
 HitsNow.id;HITS Now.id
 Horee.id;Horee.id
-IDXChannel.id;IDX Channel.id
+HunanTV.id;Hunan TV.id
+IDAsianFoodNetwork.id;ID - Asian Food Network.id
+IDBabyTV.id;ID - BabyTV.id
+IDBoomerang.id;ID - Boomerang.id
+IDCartoonNetwork.id;ID - Cartoon Network.id
+IDCNNInternational.id;ID - CNN International.id
+IDIDX.id;IDX Channel.id
+IDInfotaiment.id;ID - Infotaiment.id
+IDLifestyleAndFashion.id;ID - Lifestyle & Fashion.id
+IDMNCNews.id;ID - MNC News.id
+IDMNCSports.id;ID - MNC Sports.id
+IDMNCSports2.id;ID - MNC Sports 2.id
+IDMNCSports3.id;ID - MNC Sports 3.id
+IDMOLA1.id;ID - MOLA 1.id
+IDMOLA10.id;ID - MOLA 10.id
+IDMOLA11.id;ID - MOLA 11.id
+IDMOLA12.id;ID - MOLA 12.id
+IDMOLA13.id;ID - MOLA 13.id
+IDMOLA2.id;ID - MOLA 2.id
+IDMOLA3.id;ID - MOLA 3.id
+IDMOLA4.id;ID - MOLA 4.id
+IDMOLA5.id;ID - MOLA 5.id
+IDMOLA6.id;ID - MOLA 6.id
+IDMOLA7.id;ID - MOLA 7.id
+IDMOLA8.id;ID - MOLA 8.id
+IDMOLA9.id;ID - MOLA 9.id
+IDNatGeoWild.id;ID - Nat Geo Wild.id
+IDNationalGeographicChannel.id;ID - National Geographic Channel.id
+IDNationalGeographicWild.id;ID - National Geographic Wild.id
+IDNETTV.id;ID - NET TV.id
+IDVidio1.id;ID - Vidio 1.id
+IDVidio10.id;ID - Vidio 10.id
+IDVidio11.id;ID - Vidio 11.id
+IDVidio12.id;ID - Vidio 12.id
+IDVidio13.id;ID - Vidio 13.id
+IDVidio14.id;ID - Vidio 14.id
+IDVidio15.id;ID - Vidio 15.id
+IDVidio16.id;ID - Vidio 16.id
+IDVidio17.id;ID - Vidio 17.id
+IDVidio18.id;ID - Vidio 18.id
+IDVidio19.id;ID - Vidio 19.id
+IDVidio2.id;ID - Vidio 2.id
+IDVidio20.id;ID - Vidio 20.id
+IDVidio21.id;ID - Vidio 21.id
+IDVidio22.id;ID - Vidio 22.id
+IDVidio23.id;ID - Vidio 23.id
+IDVidio24.id;ID - Vidio 24.id
+IDVidio25.id;ID - Vidio 25.id
+IDVidio26.id;ID - Vidio 26.id
+IDVidio27.id;ID - Vidio 27.id
+IDVidio28.id;ID - Vidio 28.id
+IDVidio29.id;ID - Vidio 29.id
+IDVidio3.id;ID - Vidio 3.id
+IDVidio30.id;ID - Vidio 30.id
+IDVidio4.id;ID - Vidio 4.id
+IDVidio5.id;ID - Vidio 5.id
+IDVidio6.id;ID - Vidio 6.id
+IDVidio7.id;ID - Vidio 7.id
+IDVidio8.id;ID - Vidio 8.id
+IDVidio9.id;ID - Vidio 9.id
 IMC.id;IMC Indonesia Movie Channel.id
 Indosiar.id;Indosiar.id
 iNews.id;iNews.id
-Insert.id;!nsert.id
 JakTV.id;JAKTV.id
 JawaPosTV.id;Jawa Pos TV.id
 JTV.id;JTV.id
-Khazanah.id;Khazanah.id
 KidsTV.id;Kids TV.id
 KIX.id;KIX.id
-Knowledge+.id;Knowledge+.id
 KompasTV.id;Kompas TV.id
 KPlus.id;KPlus.id
 Life.id;Life.id
 Lifetime.id;Lifetime.id
 LoveNature.id;Love Nature.id
+MagnaChannel.id;Magna Channel.id
+MAXEats.id;MAXEats.id
 MAXKids.id;MAXKids.id
 MAXReels.id;MAXReels.id
+MAXSports.id;MAXSports.id
+MAXStreak.id;MAXStreak.id
 MAXStreamTV.id;MAXStream TV.id
 MDTV.id;MDTV.id
 MentariTV.id;Mentari TV.id
 MetroTV.id;Metro TV.id
 MNCTV.id;MNCTV.id
+MNCTVWorld.id;MNCTV World.id
 mOji.id;mOji.id
 Moonbug.id;Moonbug.id
 Motorvision+.id;Motorvision+.id
@@ -139,21 +200,18 @@ NHKWorldPremium.id;NHK World Premium.id
 Nickelodeon.id;Nickelodeon.id
 NickJR.id;Nick JR.id
 NusantaraTV.id;Nusantara TV.id
-One.id;ONE.id
-OneTV.id;One TV.id
 Originals.id;Originals.id
 OutdoorChannel.id;Outdoor Channel.id
 PhoenixChinese.id;Phoenix Chinese.id
 PhoenixInfoNews.id;Phoenix Info News.id
-PijarTV.id;Pijar TV.id
-Prambors.id;Prambors.id
 PremierLeagueTV.id;Premier League TV.id
-PSJTV.id;PSJ TV.id
-R+LIVE.id;R+ LIVE.id
+QwestTV.id;Qwest TV.id
 RCTI.id;RCTI.id
+RCTIWorld.id;RCTI World.id
 RealMadridTV.id;Real Madrid TV.id
 RockAction.id;Rock Action.id
 RockEntertainment.id;Rock Entertainment.id
+RodjaTV.id;RodjaTV.id
 RT.id;Russia Today.id
 RTV.id;RTV.id
 SCTV.id;SCTV.id
@@ -161,49 +219,43 @@ ShenzhenTV.id;Shenzhen TV.id
 SindonewsTV.id;Sindonews TV.id
 SinpoTV.id;Sin Po TV.id
 SoccerChannel.id;Soccer Channel.id
-SongTV.id;Song TV.id
-SpeedTV.id;Speed TV.id
 Sportstars.id;Sportstars.id
 Sportstars2.id;Sportstars 2.id
 Sportstars3.id;Sportstars 3.id
 Sportstars4.id;Sportstars 4.id
-SportsTV.id;Sports TV.id
 SPOTV.id;SPOTV.id
 SPOTV2.id;SPOTV 2.id
 StingrayClassica.id;Stingray Classica.id
 StudioUniversal.id;Studio Universal.id
+SunnaTV.id;Sunna TV.id
 Superrix.id;Superrix.id
+SUPRERRIX.id;SUPRERRIX.id
+TBN.id;TBN.id
 TheIndonesiaChannel.id;The Indonesia Channel.id
 Thrill.id;Thrill.id
 TLC.id;TLC.id
 Trans7.id;Trans 7.id
 TransTV.id;Trans TV.id
-TravelTV.id;Travel TV.id
 TRTWorld.id;TRT World.id
 TV5MondeAsie.id;TV5 Monde Asie.id
-TV9.id;TV 9.id
+TVBSNews.id;TVBS News.id
 tvN.id;tvN.id
 tvNMovies.id;tvN Movies.id
 tvOne.id;tvOne.id
 TVRI.id;TVRI Nasional.id
+TVRIWorld.id;TVRI World.id
 Uniques.id;Uniques.id
 V+LIVE.id;V+ LIVE.id
 V+LIVE2.id;V+ LIVE 2.id
 V+LIVE3.id;V+ LIVE 3.id
-V+LIVE4.id;V+ LIVE 4.id
-V+LIVE5.id;V+ LIVE 5.id
-V+LIVE6.id;V+ LIVE 6.id
-V+LIVE7.id;V+ LIVE 7.id
-V+LIVE8.id;V+ LIVE 8.id
-V+LIVE9.id;V+ LIVE 9.id
-V+Sports.id;V+ Sports.id
 VisionPrime.id;Vision Prime.id
-VoliTV2.id;Voli TV 2.id
 VTV.id;VTV.id
 WarnerTV.id;Warner TV.id
+wedoSports.id;wedoSports.id
+wedotvAmor.id;wedotvAmor.id
+wedotvBigStories.id;wedotvBig Stories.id
+wedotvMovies.id;wedotvMovies.id
 WionTV.id;Wion TV.id
-XtremSports.id;Xtrem Sports.id
 ZBioskop.id;Z Bioskop.id
 ZhejiangInt.id;Zhejiang Int.id
 ZooMoo.id;Zoo Moo.id
-
