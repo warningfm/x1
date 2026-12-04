@@ -35,19 +35,14 @@
 		"channel_id": "AXNIndonesia.id"
 	},
 	{
-		"origin": "AXN HD - [Channel 438].id",
-		"channel_name": "ID: AXN",
-		"channel_id": "AXNIndonesia.sg.id"
+		"origin": "BaliTV.id",
+		"channel_name": "Bali TV",
+		"channel_id": "BaliTV.id"
 	},
 	{
 		"origin": "BeritaSatu.id",
 		"channel_name": "Berita Satu",
 		"channel_id": "BeritaSatu.id"
-	},
-	{
-		"origin": "BBC Earth - [Channel 200].id",
-		"channel_name": "ID: BBC Earth",
-		"channel_id": "BBCEarthAsia.uk.id"
 	},
 	{
 		"origin": "BBCEarth.id",
@@ -58,6 +53,11 @@
 		"origin": "BBCWorldNews.id",
 		"channel_name": "BBC World News",
 		"channel_id": "BBCWorldNews.id"
+	},
+	{
+		"origin": "beINSports1.id",
+		"channel_name": "beIN Sports 1",
+		"channel_id": "beINSports1.id"
 	},
 	{
 		"origin": "BTV.id",
@@ -115,9 +115,9 @@
 		"channel_id": "CelebritiesTV.id"
 	},
 	{
-		"origin": "CINEMACHI ACTION HD - [Channel 402].id",
-		"channel_name": "ID: Cinemachi Action",
-		"channel_id": "CineachiAction.uk.id"
+		"origin": "CinemaWorld.id",
+		"channel_name": "CinemaWorld HD",
+		"channel_id": "CinemaWorld.id"
 	},
 	{
 		"origin": "Cinemachi.id",
@@ -125,9 +125,9 @@
 		"channel_id": "Cinemachi.id"
 	},
 	{
-		"origin": "CINEMACHI KIDS - [Channel 9].id",
-		"channel_name": "ID: Cinemachi Kids",
-		"channel_id": "CinemachiKids.uk.id"
+		"origin": "CitraDrama.id",
+		"channel_name": "Citra Drama",
+		"channel_id": "CitraDrama.id"
 	},
 	{
 		"origin": "CINEMACHI KIDS HD - [Channel 403].id",
