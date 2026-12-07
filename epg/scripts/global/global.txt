@@ -30,7 +30,7 @@ nzau/epg.xml.gz
 https://i.mjh.nz/nzau/epg.xml.gz
 
 thailand.xml
-https://www.open-epg.com/files/thailand.xml
+https://www.open-epg.com/files/thailand.xml.gz
 
 unitedkingdom.xml
 https://www.open-epg.com/files/unitedkingdom.xml
@@ -39,7 +39,7 @@ vietnam.xml
 https://www.open-epg.com/files/vietnam.xml
 
 indonesia.xml
-https://www.open-epg.com/files/indonesia.xml
+https://www.open-epg.com/files/indonesia.xml.gz
 
 epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
