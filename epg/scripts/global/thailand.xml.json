@@ -30,12 +30,12 @@
 		"channel_id": "DiscoveryAsia.id"
 	},
 	{
-		"origin": "Discovery Channel.th",
+		"origin": "DiscoveryChannel.th",
 		"channel_name": "Discovery Channel",
 		"channel_id": "DiscoveryChannel.id"
 	},
 	{
-		"origin": "Food Network.th",
+		"origin": "FOODNW.th",
 		"channel_name": "Food Network",
 		"channel_id": "FoodNetwork.uk"
 	},
@@ -60,7 +60,7 @@
 		"channel_id": "TLCSoutheastAsia.sg"
 	},
 	{
-		"origin": "Warner TV.th",
+		"origin": "WarnerTV.th",
 		"channel_name": "Warner TV",
 		"channel_id": "Warner.id"
 	},
