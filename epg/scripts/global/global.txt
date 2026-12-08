@@ -9,7 +9,7 @@ australia.xml.gz
 https://www.open-epg.com/files/australia.xml.gz
 
 philippines.xml
-https://www.open-epg.com/files/philippines.xml
+https://www.open-epg.com/files/philippines.xml.gz
 
 in.xml.gz
 https://i.mjh.nz/SamsungTVPlus/in.xml.gz
@@ -21,7 +21,7 @@ DStv/za.xml
 https://i.mjh.nz/DStv/za.xml.gz
 
 singapore.xml
-https://www.open-epg.com/files/singapore.xml
+https://www.open-epg.com/files/singapore.xml.gz
 
 us.xml
 https://i.mjh.nz/PlutoTV/us.xml
@@ -33,10 +33,10 @@ thailand.xml
 https://www.open-epg.com/files/thailand.xml.gz
 
 unitedkingdom.xml
-https://www.open-epg.com/files/unitedkingdom.xml
+https://www.open-epg.com/files/unitedkingdom.xml.gz
 
 vietnam.xml
-https://www.open-epg.com/files/vietnam.xml
+https://www.open-epg.com/files/vietnam.xml.gz
 
 indonesia.xml
 https://www.open-epg.com/files/indonesia.xml.gz
